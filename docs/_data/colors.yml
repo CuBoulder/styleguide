@@ -31,7 +31,7 @@
 - color: Blue
   class: background-blue
   color-only-class: background-color-blue
-  hex: '#E1F5FE'
+  hex: '#1565C0'
   type: primary
 
 - color: Light Blue

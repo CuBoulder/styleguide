@@ -19,9 +19,9 @@ $gold: $cugold;
 $gold-gray: #a6a6a6;
 
 // Links
-$blue: #0277BD;
-$blue-contrast: darken($blue, 10);
-
+$blue: #1565C0;
+//$blue-contrast: darken($blue, 10);
+$blue-contrast: $blue;
 // Secondary
 $blue-dark: #01579B;
 $blue-medium:#4FC3F7;
